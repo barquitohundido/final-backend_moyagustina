@@ -1,0 +1,20 @@
+{
+  "name": "catalogo-vinos",
+  "version": "1.0.0",
+  "description": "Trabajo Integrador Backend - Catalogo de vinos",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch ./src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2"
+  }
+}
